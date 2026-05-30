@@ -1,0 +1,15 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Camera Body -->
+  <rect x="10" y="18" width="28" height="20" rx="2" fill="none" stroke="#D4AF37" stroke-width="1.5" />
+  <path d="M 18 18 L 20 14 L 28 14 L 30 18" fill="none" stroke="#A58C46" stroke-width="1.5" stroke-linejoin="round" />
+  
+  <!-- Lens -->
+  <circle cx="24" cy="28" r="5" fill="none" stroke="#FFFFFF" stroke-width="1.5" />
+  <circle cx="24" cy="28" r="2" fill="#F3E5AB" />
+  
+  <!-- Flash Star -->
+  <path d="M 34 10 L 35 14 L 39 15 L 35 16 L 34 20 L 33 16 L 29 15 L 33 14 Z" fill="#FFFFFF">
+    <animate attributeName="opacity" values="0;1;0;0;0" dur="4s" repeatCount="indefinite" />
+    <animateTransform attributeName="transform" type="scale" values="1;1.2;1;1;1" dur="4s" repeatCount="indefinite" additive="sum" />
+  </path>
+</svg>

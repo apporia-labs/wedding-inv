@@ -1,0 +1,112 @@
+import type { ThemeConfig } from "../types";
+
+export const carnationPoemTheme: ThemeConfig = {
+  id: "carnation-poem",
+  name: "Carnation Poem",
+  category: "wedding",
+  plan: "premium",
+  isNew: true,
+
+  assets: {
+    cover: "/themes/carnation-poem/cover.svg",
+    divider: "/themes/carnation-poem/petal-divider.svg",
+    ornament: "/themes/carnation-poem/carnation-canopy.svg",
+    iconSet: "/themes/carnation-poem/icons/",
+    decorations: {
+      pageTop: "/themes/carnation-poem/top-garland.svg",
+      pageBottom: "/themes/carnation-poem/bottom-stem.svg",
+      heroCorner: "/themes/carnation-poem/bloom-corner.svg",
+      sectionMark: "/themes/carnation-poem/bud-mark.svg",
+      sectionScenes: {
+        story: {
+          src: "/themes/carnation-poem/carnation-stem.svg",
+          align: "right",
+          placement: "bottom",
+          width: "min(18rem, 42cqw)",
+          opacity: "0.82",
+        },
+        venue: {
+          src: "/themes/carnation-poem/carnation-spray.svg",
+          align: "left",
+          placement: "bottom",
+          width: "min(13rem, 32cqw)",
+          opacity: "0.72",
+        },
+        menu: {
+          src: "/themes/carnation-poem/garden-bouquet.svg",
+          align: "center",
+          placement: "bottom",
+          width: "min(18rem, 44cqw)",
+          opacity: "0.68",
+        },
+        program: {
+          src: "/themes/carnation-poem/garden-bouquet.svg",
+          align: "center",
+          placement: "bottom",
+          width: "min(22rem, 58cqw)",
+          opacity: "0.92",
+        },
+        faq: {
+          src: "/themes/carnation-poem/carnation-spray.svg",
+          align: "right",
+          placement: "bottom",
+          width: "min(12rem, 28cqw)",
+          opacity: "0.68",
+        },
+      },
+    },
+  },
+
+  introEffect: "splash",
+
+  fonts: {
+    display: "WindSong",
+    body: "Cormorant Garamond",
+    ui: "Jost",
+    googleFontsUrl:
+      "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=WindSong:wght@400;500&family=Jost:wght@400;500;600&display=swap",
+  },
+
+  sectionVariants: {
+    countdown: "ribbon",
+    program: "vine",
+    venue: "stacked",
+    menu: "showcase",
+    faq: "cards",
+  },
+
+  cssVars: {
+    colorPrimary: "#596256",
+    colorSecondary: "#8D9287",
+    colorAccent: "#8A4A57",
+    colorSurface: "#FFFCF7",
+    colorBackground: "#F6F0E6",
+    colorText: "#454B43",
+    colorTextMuted: "#817B71",
+    fontDisplay: "'WindSong', cursive",
+    fontBody: "'Cormorant Garamond', Georgia, serif",
+    invBg: "#F5EEE3",
+    invBgAlt: "#EFE6D8",
+    invPaper: "#FFFCF7",
+    invPaperSoft: "#F7F1E8",
+    invTextPrimary: "#4D554A",
+    invTextSecondary: "#686B61",
+    invTextMuted: "#9A948A",
+    invAccent: "#8B4E5A",
+    invAccentSoft: "#EAD9D7",
+    invBorder: "#DED4C9",
+    invShadow: "0 28px 82px rgba(70, 57, 47, 0.11)",
+    invFontDisplay: "'WindSong', cursive",
+    invFontBody: "'Cormorant Garamond', Georgia, serif",
+    invFontUi: "'Jost', system-ui, sans-serif",
+    invHeadingXl: "clamp(4.4rem, 16cqw, 8.8rem)",
+    invSectionGap: "2.1rem",
+    invSectionGapSm: "1.35rem",
+    invRadiusCard: "38px",
+    invButtonBg: "#4D554A",
+    invButtonText: "#FFFCF7",
+    invOrnamentOpacity: "0.95",
+    invCardWidth: "43rem",
+    invHeroMinHeight: "100dvh",
+  },
+};

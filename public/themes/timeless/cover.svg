@@ -1,0 +1,33 @@
+<svg width="960" height="1320" viewBox="0 0 960 1320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="1320" fill="#FFFDFC"/>
+  <rect x="26" y="26" width="908" height="1268" stroke="#DED6D0" stroke-width="2"/>
+  <path d="M106 309C219 199 339 143 466 139C610 134 721 177 853 90" stroke="#665552" stroke-width="7" stroke-linecap="round"/>
+  <path d="M311 156C280 112 255 75 229 31" stroke="#665552" stroke-width="5" stroke-linecap="round"/>
+  <path d="M467 139C444 95 431 58 419 18" stroke="#665552" stroke-width="5" stroke-linecap="round"/>
+  <path d="M618 159C648 111 680 78 727 43" stroke="#665552" stroke-width="5" stroke-linecap="round"/>
+  <g>
+    <ellipse cx="218" cy="202" rx="52" ry="44" fill="#ECEAE5"/>
+    <ellipse cx="266" cy="202" rx="47" ry="55" fill="#FFFEFB"/>
+    <ellipse cx="241" cy="154" rx="48" ry="39" fill="#DDD9D0"/>
+    <path d="M185 241C222 277 283 265 308 219" stroke="#8E817D" stroke-width="4" stroke-linecap="round"/>
+    <path d="M187 175C207 133 263 116 304 142" stroke="#A99E98" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g>
+    <ellipse cx="445" cy="140" rx="59" ry="49" fill="#ECEAE5"/>
+    <ellipse cx="502" cy="140" rx="52" ry="58" fill="#FFFEFB"/>
+    <ellipse cx="475" cy="86" rx="53" ry="43" fill="#DDD9D0"/>
+    <path d="M408 183C450 221 515 209 544 160" stroke="#8E817D" stroke-width="4" stroke-linecap="round"/>
+    <path d="M411 113C433 68 494 50 539 78" stroke="#A99E98" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g>
+    <ellipse cx="666" cy="133" rx="45" ry="38" fill="#E8E5DF"/>
+    <ellipse cx="710" cy="137" rx="41" ry="47" fill="#FFFEFB"/>
+    <ellipse cx="691" cy="92" rx="43" ry="34" fill="#DCD6CF"/>
+    <path d="M641 166C674 197 725 188 747 149" stroke="#8E817D" stroke-width="4" stroke-linecap="round"/>
+    <path d="M644 111C662 76 712 62 746 86" stroke="#A99E98" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <path d="M480 575C480 575 318 474 204 541C141 578 139 660 204 699C301 756 418 632 480 575ZM480 575C480 575 642 474 756 541C819 578 821 660 756 699C659 756 542 632 480 575Z" stroke="#B08459" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/>
+  <path d="M480 575V802" stroke="#B08459" stroke-width="7" stroke-linecap="round" opacity=".55"/>
+  <path d="M265 802H695" stroke="#B08459" stroke-width="7" stroke-linecap="round" opacity=".55"/>
+  <text x="480" y="925" text-anchor="middle" fill="#745F5A" font-family="Georgia, serif" font-size="42" letter-spacing="10">DOKUNUN</text>
+</svg>

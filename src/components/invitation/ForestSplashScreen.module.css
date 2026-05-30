@@ -1,0 +1,150 @@
+.forestSplash {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.bgVideo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.8;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.videoOverlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at 50% 50%,
+    rgba(242, 245, 243, 0.2) 0%,
+    rgba(242, 245, 243, 0.6) 80%,
+    rgba(242, 245, 243, 0.9) 100%
+  );
+  z-index: 2;
+  pointer-events: none;
+}
+
+.transitionContainer {
+  position: absolute;
+  inset: 0;
+  z-index: 15;
+  pointer-events: none;
+  mix-blend-mode: multiply;
+}
+
+.transitionVideo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.contentOverlay {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: min(8dvh, 5rem);
+  text-align: center;
+}
+
+.headerArea {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  max-width: 32rem;
+  padding-inline: 1.5rem;
+}
+
+.eyebrow {
+  font-family: var(--inv-font-ui, system-ui, sans-serif);
+  color: #708A7C;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.names {
+  font-family: var(--inv-font-display, 'Playfair Display', Georgia, serif);
+  color: #2D4A3E;
+  font-size: clamp(2.5rem, 8vw, 4.5rem);
+  line-height: 1.1;
+  font-weight: 400;
+}
+
+.buttonWrapper {
+  margin-top: auto;
+  display: flex;
+  justify-content: center;
+}
+
+.openButton {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 6.5rem;
+  height: 6.5rem;
+  border-radius: 50%;
+  border: 1px solid rgba(212, 175, 55, 0.5);
+  background: radial-gradient(circle at 35% 35%, #fff 0%, #f7f9f8 50%, #e6ece9 100%);
+  color: #2D4A3E;
+  box-shadow: 0 10px 25px rgba(45, 74, 62, 0.15),
+              0 0 0 6px rgba(212, 175, 55, 0.15);
+  cursor: pointer;
+  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.3s ease;
+  animation: pulseButton 2.5s infinite ease-in-out;
+}
+
+.openButton:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 30px rgba(45, 74, 62, 0.2),
+              0 0 0 10px rgba(212, 175, 55, 0.25);
+}
+
+.openButton:active {
+  transform: scale(0.95);
+}
+
+.buttonText {
+  font-family: var(--inv-font-ui, system-ui, sans-serif);
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  color: #708A7C;
+}
+
+.buttonSubtext {
+  font-family: var(--inv-font-display, serif);
+  font-size: 1.5rem;
+  font-weight: 400;
+  letter-spacing: -1px;
+  color: #D4AF37;
+  margin-top: -0.2rem;
+}
+
+@keyframes pulseButton {
+  0%, 100% {
+    box-shadow: 0 10px 25px rgba(45, 74, 62, 0.15),
+                0 0 0 6px rgba(212, 175, 55, 0.15);
+  }
+  50% {
+    box-shadow: 0 10px 25px rgba(45, 74, 62, 0.15),
+                0 0 0 12px rgba(212, 175, 55, 0.25);
+  }
+}

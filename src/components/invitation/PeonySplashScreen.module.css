@@ -1,0 +1,144 @@
+.peonySplash {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  overflow: hidden;
+}
+
+.bgVideo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.9;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.videoOverlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at 50% 50%,
+    rgba(24, 9, 19, 0.1) 0%,
+    rgba(24, 9, 19, 0.45) 80%,
+    rgba(24, 9, 19, 0.85) 100%
+  );
+  z-index: 2;
+  pointer-events: none;
+}
+
+.contentOverlay {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: min(8dvh, 5rem);
+  text-align: center;
+}
+
+.headerArea {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  max-width: 32rem;
+  padding-inline: 1.5rem;
+}
+
+.eyebrow {
+  font-family: var(--inv-font-ui, system-ui, sans-serif);
+  color: #D4AF37;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.names {
+  font-family: var(--inv-font-display, 'Cormorant Upright', Georgia, serif);
+  color: #F7F2EA;
+  font-size: clamp(2.5rem, 8vw, 4rem);
+  line-height: 1.1;
+  font-weight: 300;
+  text-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);
+}
+
+.buttonWrapper {
+  margin-top: auto;
+  display: flex;
+  justify-content: center;
+}
+
+.openButton {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 7.5rem;
+  height: 7.5rem;
+  border-radius: 50%;
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  background: radial-gradient(circle at 35% 35%, #e6c15c 0%, #b8860b 50%, #7d5a03 100%);
+  color: #fff8dc;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45),
+              inset 0 2px 4px rgba(255, 255, 255, 0.4),
+              0 0 0 6px rgba(212, 175, 55, 0.12);
+  cursor: pointer;
+  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.3s ease;
+  animation: pulseButton 2s infinite ease-in-out;
+}
+
+.openButton:hover {
+  transform: scale(1.06);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55),
+              inset 0 2px 4px rgba(255, 255, 255, 0.5),
+              0 0 0 10px rgba(212, 175, 55, 0.2);
+}
+
+.openButton:active {
+  transform: scale(0.96);
+}
+
+.buttonText {
+  font-family: var(--inv-font-ui, system-ui, sans-serif);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-shadow: 0 -1px 1px rgba(0, 0, 0, 0.5);
+  margin-top: 0.2rem;
+}
+
+.buttonSubtext {
+  font-family: var(--inv-font-display, serif);
+  font-size: 1.4rem;
+  font-weight: 600;
+  letter-spacing: -1px;
+  opacity: 0.9;
+  text-shadow: 0 -1px 1px rgba(0, 0, 0, 0.5);
+  margin-top: -0.1rem;
+}
+
+@keyframes pulseButton {
+  0%, 100% {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45),
+                inset 0 2px 4px rgba(255, 255, 255, 0.4),
+                0 0 0 6px rgba(212, 175, 55, 0.12);
+  }
+  50% {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45),
+                inset 0 2px 4px rgba(255, 255, 255, 0.4),
+                0 0 0 14px rgba(212, 175, 55, 0.25);
+  }
+}

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 180" width="800" height="180">
+  <!-- Top garland: flowing vine with roses across the width -->
+  <defs>
+    <linearGradient id="vine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2D5A27" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#3A6B32"/>
+      <stop offset="100%" stop-color="#2D5A27" stop-opacity="0.7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Main vine path -->
+  <path d="M0,80 Q100,50 200,80 Q300,110 400,70 Q500,30 600,70 Q700,110 800,75"
+        fill="none" stroke="url(#vine)" stroke-width="2.5"/>
+
+  <!-- Secondary vine -->
+  <path d="M0,95 Q120,75 240,95 Q360,115 480,85 Q600,55 720,85 Q760,95 800,90"
+        fill="none" stroke="#2D5A27" stroke-width="1.2" opacity="0.5"/>
+
+  <!-- Leaf clusters along vine -->
+  <g fill="#2D5A27" opacity="0.8">
+    <ellipse cx="80" cy="75" rx="20" ry="9" transform="rotate(-25,80,75)"/>
+    <ellipse cx="110" cy="65" rx="16" ry="7" transform="rotate(-40,110,65)"/>
+    <ellipse cx="200" cy="80" rx="20" ry="9" transform="rotate(10,200,80)"/>
+    <ellipse cx="240" cy="72" rx="18" ry="8" transform="rotate(30,240,72)"/>
+    <ellipse cx="320" cy="90" rx="20" ry="9" transform="rotate(-15,320,90)"/>
+    <ellipse cx="360" cy="78" rx="16" ry="7" transform="rotate(-35,360,78)"/>
+    <ellipse cx="440" cy="68" rx="20" ry="9" transform="rotate(20,440,68)"/>
+    <ellipse cx="480" cy="78" rx="18" ry="8" transform="rotate(40,480,78)"/>
+    <ellipse cx="560" cy="68" rx="20" ry="9" transform="rotate(-20,560,68)"/>
+    <ellipse cx="600" cy="78" rx="16" ry="7" transform="rotate(-40,600,78)"/>
+    <ellipse cx="680" cy="82" rx="20" ry="9" transform="rotate(15,680,82)"/>
+    <ellipse cx="720" cy="72" rx="16" ry="7" transform="rotate(35,720,72)"/>
+  </g>
+
+  <!-- Rose blooms -->
+  <!-- Rose at 160 -->
+  <g transform="translate(160,65)">
+    <circle r="16" fill="#8B1A35" opacity="0.85"/>
+    <ellipse cx="0" cy="-5" rx="9" ry="12" fill="#C0395A" opacity="0.9"/>
+    <ellipse cx="8" cy="3" rx="9" ry="12" fill="#B03055" transform="rotate(65)" opacity="0.9"/>
+    <ellipse cx="-8" cy="3" rx="9" ry="12" fill="#B03055" transform="rotate(-65)" opacity="0.9"/>
+    <circle r="4" fill="#E87090"/>
+  </g>
+  <!-- Rose at 400 (center) -->
+  <g transform="translate(400,68)">
+    <circle r="20" fill="#8B1A35" opacity="0.9"/>
+    <ellipse cx="0" cy="-6" rx="11" ry="14" fill="#C0395A"/>
+    <ellipse cx="10" cy="4" rx="11" ry="14" fill="#B03055" transform="rotate(65)" opacity="0.95"/>
+    <ellipse cx="-10" cy="4" rx="11" ry="14" fill="#B03055" transform="rotate(-65)" opacity="0.95"/>
+    <circle r="5" fill="#E87090"/>
+  </g>
+  <!-- Rose at 640 -->
+  <g transform="translate(640,70)">
+    <circle r="16" fill="#8B1A35" opacity="0.85"/>
+    <ellipse cx="0" cy="-5" rx="9" ry="12" fill="#C0395A" opacity="0.9"/>
+    <ellipse cx="8" cy="3" rx="9" ry="12" fill="#B03055" transform="rotate(65)" opacity="0.9"/>
+    <ellipse cx="-8" cy="3" rx="9" ry="12" fill="#B03055" transform="rotate(-65)" opacity="0.9"/>
+    <circle r="4" fill="#E87090"/>
+  </g>
+
+  <!-- Small buds scattered -->
+  <circle cx="60" cy="72" r="6" fill="#A52040" opacity="0.7"/>
+  <circle cx="290" cy="80" r="7" fill="#A52040" opacity="0.75"/>
+  <circle cx="510" cy="72" r="6" fill="#A52040" opacity="0.7"/>
+  <circle cx="740" cy="78" r="6" fill="#A52040" opacity="0.7"/>
+
+  <!-- Gold accent dots on vine -->
+  <g fill="#D4AF37" opacity="0.6">
+    <circle cx="130" cy="82" r="2"/>
+    <circle cx="270" cy="88" r="2"/>
+    <circle cx="470" cy="78" r="2"/>
+    <circle cx="610" cy="76" r="2"/>
+    <circle cx="770" cy="82" r="2"/>
+  </g>
+</svg>

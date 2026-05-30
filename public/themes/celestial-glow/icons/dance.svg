@@ -1,0 +1,17 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Musical Notes -->
+  <g stroke="#D4AF37" stroke-width="1.5" fill="none">
+    <path d="M18 30 L 18 14 L 32 10 L 32 26" />
+    <path d="M18 18 L 32 14" />
+    <circle cx="15" cy="30" r="3" fill="#D4AF37" />
+    <circle cx="29" cy="26" r="3" fill="#D4AF37" />
+  </g>
+  
+  <!-- Floating Stars -->
+  <path d="M 10 14 L 11 16 L 13 17 L 11 18 L 10 20 L 9 18 L 7 17 L 9 16 Z" fill="#F3E5AB">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="1.8s" repeatCount="indefinite" />
+  </path>
+  <path d="M 38 22 L 39 25 L 42 26 L 39 27 L 38 30 L 37 27 L 34 26 L 37 25 Z" fill="#FFFFFF">
+    <animate attributeName="opacity" values="0.5;1;0.5" dur="2.2s" repeatCount="indefinite" />
+  </path>
+</svg>

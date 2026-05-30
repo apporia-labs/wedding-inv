@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 80" width="600" height="80">
+  <defs>
+    <linearGradient id="gld" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B8860B" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#D4AF37"/>
+      <stop offset="50%" stop-color="#F0D060"/>
+      <stop offset="70%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#B8860B" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Main center line -->
+  <line x1="0" y1="40" x2="600" y2="40" stroke="url(#gld)" stroke-width="1"/>
+
+  <!-- Left side ornament -->
+  <g transform="translate(180,40)">
+    <circle r="3" fill="#D4AF37"/>
+    <line x1="-60" y1="0" x2="-30" y2="0" stroke="#D4AF37" stroke-width="0.8"/>
+    <path d="M-30,0 Q-20,-10 -10,0 Q0,10 10,0 Q20,-10 30,0" fill="none" stroke="#D4AF37" stroke-width="0.8"/>
+    <line x1="30" y1="0" x2="60" y2="0" stroke="#D4AF37" stroke-width="0.8"/>
+  </g>
+
+  <!-- Center rose bud -->
+  <g transform="translate(300,40)">
+    <circle r="12" fill="none" stroke="#D4AF37" stroke-width="0.8"/>
+    <ellipse cx="0" cy="-4" rx="6" ry="8" fill="#C0395A" opacity="0.85"/>
+    <ellipse cx="5" cy="2" rx="6" ry="8" fill="#A52040" transform="rotate(60)" opacity="0.85"/>
+    <ellipse cx="-5" cy="2" rx="6" ry="8" fill="#A52040" transform="rotate(-60)" opacity="0.85"/>
+    <circle r="3" fill="#E87090"/>
+    <!-- Side leaves -->
+    <ellipse cx="-16" cy="0" rx="8" ry="5" fill="#2D5A27" transform="rotate(15,-16,0)" opacity="0.8"/>
+    <ellipse cx="16" cy="0" rx="8" ry="5" fill="#2D5A27" transform="rotate(-15,16,0)" opacity="0.8"/>
+  </g>
+
+  <!-- Right side ornament (mirror) -->
+  <g transform="translate(420,40)">
+    <circle r="3" fill="#D4AF37"/>
+    <line x1="-60" y1="0" x2="-30" y2="0" stroke="#D4AF37" stroke-width="0.8"/>
+    <path d="M-30,0 Q-20,-10 -10,0 Q0,10 10,0 Q20,-10 30,0" fill="none" stroke="#D4AF37" stroke-width="0.8"/>
+    <line x1="30" y1="0" x2="60" y2="0" stroke="#D4AF37" stroke-width="0.8"/>
+  </g>
+
+  <!-- Diamond end accents -->
+  <polygon points="10,40 16,35 22,40 16,45" fill="#D4AF37" opacity="0.7"/>
+  <polygon points="578,40 584,35 590,40 584,45" fill="#D4AF37" opacity="0.7"/>
+</svg>

@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1A0A0F"/>
+      <stop offset="100%" stop-color="#2D0F1C"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D4AF37"/>
+      <stop offset="50%" stop-color="#F0D060"/>
+      <stop offset="100%" stop-color="#B8860B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C0395A" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#1A0A0F" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <rect width="600" height="800" fill="url(#glow)"/>
+
+  <!-- Outer gold frame -->
+  <rect x="18" y="18" width="564" height="764" fill="none" stroke="url(#gold)" stroke-width="1.5" rx="4"/>
+  <rect x="26" y="26" width="548" height="748" fill="none" stroke="url(#gold)" stroke-width="0.5" rx="3" stroke-dasharray="6,4"/>
+
+  <!-- Corner ornaments -->
+  <g fill="none" stroke="url(#gold)" stroke-width="1.2">
+    <!-- Top-left -->
+    <path d="M40,40 Q60,40 60,60 M40,40 L40,70 M40,40 L70,40"/>
+    <circle cx="40" cy="40" r="4" fill="#D4AF37"/>
+    <!-- Top-right -->
+    <path d="M560,40 Q540,40 540,60 M560,40 L560,70 M560,40 L530,40"/>
+    <circle cx="560" cy="40" r="4" fill="#D4AF37"/>
+    <!-- Bottom-left -->
+    <path d="M40,760 Q60,760 60,740 M40,760 L40,730 M40,760 L70,760"/>
+    <circle cx="40" cy="760" r="4" fill="#D4AF37"/>
+    <!-- Bottom-right -->
+    <path d="M560,760 Q540,760 540,740 M560,760 L560,730 M560,760 L530,760"/>
+    <circle cx="560" cy="760" r="4" fill="#D4AF37"/>
+  </g>
+
+  <!-- Top floral cluster -->
+  <g opacity="0.9">
+    <!-- Large rose center top -->
+    <g transform="translate(300,90)">
+      <circle r="28" fill="#8B1A35" opacity="0.7"/>
+      <circle r="22" fill="#A52040"/>
+      <ellipse cx="0" cy="-8" rx="12" ry="16" fill="#C0395A" opacity="0.8"/>
+      <ellipse cx="10" cy="5" rx="12" ry="16" fill="#B83055" transform="rotate(60)" opacity="0.8"/>
+      <ellipse cx="-10" cy="5" rx="12" ry="16" fill="#B83055" transform="rotate(-60)" opacity="0.8"/>
+      <ellipse cx="0" cy="10" rx="10" ry="14" fill="#D0506A" opacity="0.9"/>
+      <ellipse cx="8" cy="-5" rx="9" ry="12" fill="#D86080" transform="rotate(40)" opacity="0.9"/>
+      <circle r="6" fill="#E87090"/>
+      <circle r="3" fill="#F0A0B0"/>
+    </g>
+    <!-- Side roses -->
+    <g transform="translate(190,115)">
+      <circle r="18" fill="#7A1530" opacity="0.8"/>
+      <ellipse cx="0" cy="-6" rx="9" ry="12" fill="#A52040" opacity="0.85"/>
+      <ellipse cx="8" cy="4" rx="9" ry="12" fill="#A52040" transform="rotate(60)" opacity="0.85"/>
+      <ellipse cx="-8" cy="4" rx="9" ry="12" fill="#A52040" transform="rotate(-60)" opacity="0.85"/>
+      <circle r="5" fill="#D06070"/>
+    </g>
+    <g transform="translate(410,115)">
+      <circle r="18" fill="#7A1530" opacity="0.8"/>
+      <ellipse cx="0" cy="-6" rx="9" ry="12" fill="#A52040" opacity="0.85"/>
+      <ellipse cx="8" cy="4" rx="9" ry="12" fill="#A52040" transform="rotate(60)" opacity="0.85"/>
+      <ellipse cx="-8" cy="4" rx="9" ry="12" fill="#A52040" transform="rotate(-60)" opacity="0.85"/>
+      <circle r="5" fill="#D06070"/>
+    </g>
+    <!-- Leaves -->
+    <ellipse cx="240" cy="105" rx="22" ry="10" fill="#2D5A27" transform="rotate(-30,240,105)" opacity="0.8"/>
+    <ellipse cx="360" cy="105" rx="22" ry="10" fill="#2D5A27" transform="rotate(30,360,105)" opacity="0.8"/>
+    <ellipse cx="150" cy="130" rx="18" ry="8" fill="#3A6B32" transform="rotate(-50,150,130)" opacity="0.7"/>
+    <ellipse cx="450" cy="130" rx="18" ry="8" fill="#3A6B32" transform="rotate(50,450,130)" opacity="0.7"/>
+    <!-- Small buds -->
+    <circle cx="155" cy="100" r="7" fill="#C0395A" opacity="0.7"/>
+    <circle cx="445" cy="100" r="7" fill="#C0395A" opacity="0.7"/>
+    <circle cx="130" cy="155" r="5" fill="#A52040" opacity="0.6"/>
+    <circle cx="470" cy="155" r="5" fill="#A52040" opacity="0.6"/>
+  </g>
+
+  <!-- Gold vine stems top -->
+  <g fill="none" stroke="#8B6914" stroke-width="1" opacity="0.6">
+    <path d="M300,120 Q270,150 220,160 Q180,165 150,185"/>
+    <path d="M300,120 Q330,150 380,160 Q420,165 450,185"/>
+    <path d="M220,160 Q200,175 180,200"/>
+    <path d="M380,160 Q400,175 420,200"/>
+  </g>
+
+  <!-- Center divider line -->
+  <g opacity="0.7">
+    <line x1="80" y1="210" x2="240" y2="210" stroke="url(#gold)" stroke-width="0.8"/>
+    <path d="M250,210 Q270,200 300,210 Q330,220 350,210" fill="none" stroke="url(#gold)" stroke-width="0.8"/>
+    <line x1="360" y1="210" x2="520" y2="210" stroke="url(#gold)" stroke-width="0.8"/>
+    <circle cx="300" cy="210" r="3" fill="#D4AF37"/>
+    <circle cx="240" cy="210" r="2" fill="#D4AF37"/>
+    <circle cx="360" cy="210" r="2" fill="#D4AF37"/>
+  </g>
+
+  <!-- Text area: couple names placeholder -->
+  <text x="300" y="290" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#D4AF37" opacity="0.9" letter-spacing="6">WEDDING INVITATION</text>
+  <text x="300" y="370" text-anchor="middle" font-family="Georgia, serif" font-size="52" fill="#F0D8E0" font-style="italic">Zeynep</text>
+  <text x="300" y="420" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#D4AF37" letter-spacing="4">&amp;</text>
+  <text x="300" y="480" text-anchor="middle" font-family="Georgia, serif" font-size="52" fill="#F0D8E0" font-style="italic">Emirhan</text>
+
+  <!-- Bottom separator -->
+  <g opacity="0.7">
+    <line x1="80" y1="530" x2="240" y2="530" stroke="url(#gold)" stroke-width="0.8"/>
+    <path d="M250,530 Q270,520 300,530 Q330,540 350,530" fill="none" stroke="url(#gold)" stroke-width="0.8"/>
+    <line x1="360" y1="530" x2="520" y2="530" stroke="url(#gold)" stroke-width="0.8"/>
+    <circle cx="300" cy="530" r="3" fill="#D4AF37"/>
+  </g>
+
+  <text x="300" y="575" text-anchor="middle" font-family="Georgia, serif" font-size="16" fill="#D4AF37" opacity="0.9" letter-spacing="3">15 Haziran 2026</text>
+  <text x="300" y="605" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#C8A0A8" letter-spacing="2">İstanbul</text>
+
+  <!-- Bottom floral cluster -->
+  <g opacity="0.9" transform="translate(0,720)">
+    <g transform="translate(300,-10)">
+      <circle r="22" fill="#8B1A35" opacity="0.8"/>
+      <ellipse cx="0" cy="-6" rx="10" ry="14" fill="#C0395A" opacity="0.85"/>
+      <ellipse cx="9" cy="4" rx="10" ry="14" fill="#B83055" transform="rotate(60)" opacity="0.85"/>
+      <ellipse cx="-9" cy="4" rx="10" ry="14" fill="#B83055" transform="rotate(-60)" opacity="0.85"/>
+      <circle r="5" fill="#E87090"/>
+    </g>
+    <g transform="translate(200,10)">
+      <circle r="14" fill="#7A1530" opacity="0.75"/>
+      <ellipse cx="0" cy="-5" rx="8" ry="10" fill="#A52040" opacity="0.8"/>
+      <ellipse cx="7" cy="3" rx="8" ry="10" fill="#A52040" transform="rotate(60)" opacity="0.8"/>
+      <circle r="4" fill="#D06070"/>
+    </g>
+    <g transform="translate(400,10)">
+      <circle r="14" fill="#7A1530" opacity="0.75"/>
+      <ellipse cx="0" cy="-5" rx="8" ry="10" fill="#A52040" opacity="0.8"/>
+      <ellipse cx="7" cy="3" rx="8" ry="10" fill="#A52040" transform="rotate(-60)" opacity="0.8"/>
+      <circle r="4" fill="#D06070"/>
+    </g>
+    <ellipse cx="250" cy="5" rx="18" ry="8" fill="#2D5A27" transform="rotate(-30,250,5)" opacity="0.8"/>
+    <ellipse cx="350" cy="5" rx="18" ry="8" fill="#2D5A27" transform="rotate(30,350,5)" opacity="0.8"/>
+    <ellipse cx="155" cy="15" rx="16" ry="7" fill="#3A6B32" transform="rotate(-45,155,15)" opacity="0.7"/>
+    <ellipse cx="445" cy="15" rx="16" ry="7" fill="#3A6B32" transform="rotate(45,445,15)" opacity="0.7"/>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Glowing star accent -->
+  <path d="M 40 10 L 41 14 L 45 15 L 41 16 L 40 20 L 39 16 L 35 15 L 39 14 Z" fill="#D4AF37">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="2s" repeatCount="indefinite" />
+  </path>
+  
+  <!-- Cake Base -->
+  <path d="M12 36 L 36 36" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" />
+  <path d="M16 36 L 16 26 C 16 24 32 24 32 26 L 32 36" fill="none" stroke="#A58C46" stroke-width="1.5" />
+  
+  <!-- Middle Tier -->
+  <path d="M20 26 L 20 18 C 20 16 28 16 28 18 L 28 26" fill="none" stroke="#D4AF37" stroke-width="1.5" />
+  
+  <!-- Candle -->
+  <path d="M24 18 L 24 14" stroke="#F3E5AB" stroke-width="1.5" />
+  <!-- Flame -->
+  <path d="M24 10 C 26 12 24 14 24 14 C 24 14 22 12 24 10 Z" fill="#FFFFFF">
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="1s" repeatCount="indefinite" />
+  </path>
+</svg>

@@ -1,0 +1,19 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Plate -->
+  <circle cx="24" cy="28" r="10" fill="none" stroke="#D4AF37" stroke-width="1.5" />
+  <circle cx="24" cy="28" r="6" fill="none" stroke="#A58C46" stroke-width="1" />
+  
+  <!-- Cutlery -->
+  <path d="M10 16 L 10 36 M8 22 L 12 22 M8 16 L 8 22 M10 16 L 10 22 M12 16 L 12 22" stroke="#FFFFFF" stroke-width="1" />
+  <path d="M38 16 C 38 22 34 22 34 22 L 34 36 M38 16 L 38 22" stroke="#FFFFFF" stroke-width="1" />
+  
+  <!-- Steam / Magic Dust -->
+  <path d="M22 14 Q 24 10 22 6" fill="none" stroke="#F3E5AB" stroke-width="1" stroke-linecap="round">
+    <animate attributeName="opacity" values="0;1;0" dur="3s" repeatCount="indefinite" />
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -2" dur="3s" repeatCount="indefinite" />
+  </path>
+  <path d="M26 16 Q 28 12 26 8" fill="none" stroke="#F3E5AB" stroke-width="1" stroke-linecap="round">
+    <animate attributeName="opacity" values="0;1;0" dur="2.5s" begin="1s" repeatCount="indefinite" />
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -2" dur="2.5s" begin="1s" repeatCount="indefinite" />
+  </path>
+</svg>

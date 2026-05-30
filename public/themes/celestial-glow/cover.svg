@@ -1,0 +1,102 @@
+<svg width="800" height="1120" viewBox="0 0 800 1120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgNight" x1="0" y1="0" x2="800" y2="1120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#050914"/>
+      <stop offset="1" stop-color="#0B132B"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="moonGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="20" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="800" height="1120" fill="url(#bgNight)"/>
+  
+  <!-- Twinkling Stars -->
+  <g fill="#FFFFFF" filter="url(#glow)">
+    <!-- Star 1 -->
+    <circle cx="100" cy="150" r="2">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="3s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="250" cy="80" r="1.5">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="600" cy="200" r="2.5">
+      <animate attributeName="opacity" values="0.1;0.8;0.1" dur="2.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="720" cy="120" r="1.5">
+      <animate attributeName="opacity" values="0.3;0.9;0.3" dur="5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="400" cy="300" r="2">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="3.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="150" cy="450" r="1.5">
+      <animate attributeName="opacity" values="0.2;0.7;0.2" dur="4.2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="680" cy="500" r="2">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="100" cy="800" r="2.5">
+      <animate attributeName="opacity" values="0.1;0.8;0.1" dur="2.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="500" cy="950" r="1.5">
+      <animate attributeName="opacity" values="0.3;0.9;0.3" dur="5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="750" cy="1000" r="2">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="3.5s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Shooting Star -->
+  <g opacity="0">
+    <path d="M 900 -50 L 500 350" stroke="url(#shootingStarGradient)" stroke-width="2" stroke-linecap="round" />
+    <defs>
+      <linearGradient id="shootingStarGradient" x1="1" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
+        <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+    <animate attributeName="opacity" values="0;1;0" keyTimes="0;0.5;1" dur="4s" begin="2s" repeatCount="indefinite" />
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="-400 400" dur="4s" begin="2s" repeatCount="indefinite" />
+  </g>
+
+  <!-- Glowing Crescent Moon -->
+  <g filter="url(#moonGlow)" transform="translate(600, 200) rotate(15)">
+    <path d="M 0,0 A 50,50 0 1,1 -35,85 A 60,60 0 1,0 0,0 Z" fill="#D4AF37" opacity="0.8">
+       <animate attributeName="opacity" values="0.7;0.9;0.7" dur="6s" repeatCount="indefinite" />
+    </path>
+    <path d="M 0,0 A 50,50 0 1,1 -35,85 A 60,60 0 1,0 0,0 Z" fill="#F3E5AB" opacity="0.4">
+       <animate attributeName="opacity" values="0.3;0.6;0.3" dur="6s" repeatCount="indefinite" />
+    </path>
+  </g>
+
+  <!-- Elegant Gold Arch/Frame -->
+  <g opacity="0.5">
+    <path d="M 50 1050 L 50 400 C 50 150 750 150 750 400 L 750 1050" stroke="#D4AF37" stroke-width="3" fill="none" />
+    <path d="M 65 1050 L 65 400 C 65 170 735 170 735 400 L 735 1050" stroke="#A58C46" stroke-width="1" fill="none" />
+  </g>
+
+  <!-- Title Placeholders -->
+  <g opacity="0.9" text-anchor="middle">
+    <text x="400" y="280" fill="#D4AF37" font-family="'Cinzel Decorative', serif" font-size="28" letter-spacing="4">NİŞAN TÖRENİ</text>
+    <text x="400" y="450" fill="#F8F9FA" font-family="'Cormorant Garamond', serif" font-size="80">01|07|28</text>
+    <path d="M 320 490 L 480 490" stroke="#A58C46" stroke-width="1.5" />
+    <text x="400" y="550" fill="#B0B5C1" font-family="'Jost', sans-serif" font-size="24" letter-spacing="8">CUMARTESİ</text>
+  </g>
+
+  <!-- Bottom Details -->
+  <g opacity="0.6">
+    <path d="M 400 950 L 400 1000" stroke="#D4AF37" stroke-width="2" />
+    <circle cx="400" cy="1010" r="4" fill="#D4AF37" />
+  </g>
+</svg>

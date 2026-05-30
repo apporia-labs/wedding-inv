@@ -1,0 +1,133 @@
+export interface ReviewEntry {
+  id: string;
+  name: string;
+  initials: string;
+  date: string;
+  rating: 4 | 5;
+  text: string;
+  theme: string;
+  eventType: "Düğün" | "Nişan" | "Kına";
+  verified: boolean;
+  city: string;
+  plan: "Premium" | "Exclusive" | "Save the Date";
+}
+
+export const REVIEWS: readonly ReviewEntry[] = [
+  {
+    id: "fatma-emre-2026-04",
+    name: "Fatma & Emre",
+    initials: "FE",
+    date: "18 Nisan 2026",
+    rating: 5,
+    text: "Panel çok düzenliydi. Temayı seçtikten sonra tüm detayları sakin sakin girdik, RSVP takibi de düğün haftasında inanılmaz işimize yaradı.",
+    theme: "Timeless",
+    eventType: "Düğün",
+    verified: true,
+    city: "İzmir",
+    plan: "Premium",
+  },
+  {
+    id: "melis-kaan-2026-04",
+    name: "Melis & Kaan",
+    initials: "MK",
+    date: "11 Nisan 2026",
+    rating: 5,
+    text: "Davetiye linkini paylaşınca herkes tasarımın bize çok benzediğini söyledi. Müzik, program ve mekan akışı tek bir yerden yönetildiği için ekstra uğraş çıkmadı.",
+    theme: "Aqua Blossom",
+    eventType: "Nişan",
+    verified: true,
+    city: "Bursa",
+    plan: "Premium",
+  },
+  {
+    id: "selin-berk-2026-03",
+    name: "Selin & Berk",
+    initials: "SB",
+    date: "29 Mart 2026",
+    rating: 5,
+    text: "Basılı davetiye gibi bir hissi dijitalde yakalamak istiyorduk. Özellikle giriş seremonisi ve tema detayları tam aradığımız premium etkiyi verdi.",
+    theme: "Carnation Poem",
+    eventType: "Düğün",
+    verified: true,
+    city: "Ankara",
+    plan: "Exclusive",
+  },
+  {
+    id: "zeynep-arda-2026-03",
+    name: "Zeynep & Arda",
+    initials: "ZA",
+    date: "21 Mart 2026",
+    rating: 5,
+    text: "Koleksiyonda aynı hissettirmeyen birden fazla seçenek olması çok iyi. Temalar arasında geçiş yapıp en doğru görünümü seçmek gerçekten kolaydı.",
+    theme: "Union",
+    eventType: "Düğün",
+    verified: true,
+    city: "İstanbul",
+    plan: "Exclusive",
+  },
+  {
+    id: "irem-mert-2026-03",
+    name: "İrem & Mert",
+    initials: "İM",
+    date: "14 Mart 2026",
+    rating: 4,
+    text: "İlk kurulum çok rahattı, özellikle davetiye bilgilerini panelden değiştirebilmek işimizi hızlandırdı. Son dakika iki küçük güncelleme de sorunsuz oldu.",
+    theme: "Aqua Blossom",
+    eventType: "Nişan",
+    verified: true,
+    city: "Eskişehir",
+    plan: "Premium",
+  },
+  {
+    id: "elif-caner-2026-02",
+    name: "Elif & Caner",
+    initials: "EC",
+    date: "27 Şubat 2026",
+    rating: 5,
+    text: "Aile büyüklerimiz dahil herkes çok rahat kullandı. Link üzerinden ulaşım, saat ve RSVP bilgileri görünür olunca sorular ciddi şekilde azaldı.",
+    theme: "Timeless",
+    eventType: "Düğün",
+    verified: true,
+    city: "Adana",
+    plan: "Premium",
+  },
+  {
+    id: "aysu-umut-2026-02",
+    name: "Aysu & Umut",
+    initials: "AU",
+    date: "16 Şubat 2026",
+    rating: 5,
+    text: "Save the Date sayfasını hızlıca yayına alıp ardından ana davetiyeye geçtik. Akışın adım adım ilerlemesi bizim için çok güven vericiydi.",
+    theme: "Carnation Poem",
+    eventType: "Nişan",
+    verified: true,
+    city: "Antalya",
+    plan: "Save the Date",
+  },
+  {
+    id: "naz-deniz-2026-01",
+    name: "Naz & Deniz",
+    initials: "ND",
+    date: "31 Ocak 2026",
+    rating: 5,
+    text: "Misafirlerin yanıtlarını tek panelde görmek gerçekten fark yarattı. Hangi aileden kaç kişi geliyor sorusunu ilk kez bu kadar rahat yönettik.",
+    theme: "Union",
+    eventType: "Düğün",
+    verified: true,
+    city: "Mersin",
+    plan: "Exclusive",
+  },
+  {
+    id: "ece-kerem-2026-01",
+    name: "Ece & Kerem",
+    initials: "EK",
+    date: "19 Ocak 2026",
+    rating: 5,
+    text: "Tasarım tarafı çok güçlüydü ama bizi asıl etkileyen şey ürünün sakin ve anlaşılır olması oldu. Ne yapacağımızı her adımda biliyorduk.",
+    theme: "Timeless",
+    eventType: "Düğün",
+    verified: true,
+    city: "Samsun",
+    plan: "Premium",
+  },
+];

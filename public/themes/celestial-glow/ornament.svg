@@ -1,0 +1,56 @@
+<svg width="400" height="400" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="ornamentGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="10" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Outer Rings -->
+  <g stroke="#D4AF37" stroke-width="1" opacity="0.4" fill="none">
+    <circle cx="200" cy="200" r="160" />
+    <circle cx="200" cy="200" r="140" stroke-dasharray="4 8" />
+    <circle cx="200" cy="200" r="120" />
+  </g>
+
+  <!-- Rotating Star Ring -->
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="0 200 200" to="360 200 200" dur="40s" repeatCount="indefinite" />
+    <!-- 8 points on ring -->
+    <circle cx="200" cy="60" r="3" fill="#F3E5AB" />
+    <circle cx="200" cy="340" r="3" fill="#F3E5AB" />
+    <circle cx="60" cy="200" r="3" fill="#F3E5AB" />
+    <circle cx="340" cy="200" r="3" fill="#F3E5AB" />
+    <circle cx="101" cy="101" r="2" fill="#FFFFFF" />
+    <circle cx="299" cy="299" r="2" fill="#FFFFFF" />
+    <circle cx="101" cy="299" r="2" fill="#FFFFFF" />
+    <circle cx="299" cy="101" r="2" fill="#FFFFFF" />
+  </g>
+
+  <!-- Inner Rotating Star Ring (Counter-clockwise) -->
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="360 200 200" to="0 200 200" dur="25s" repeatCount="indefinite" />
+    <!-- 4 points on ring -->
+    <path d="M200 75 L 202 80 L 200 85 L 198 80 Z" fill="#D4AF37" />
+    <path d="M200 315 L 202 320 L 200 325 L 198 320 Z" fill="#D4AF37" />
+    <path d="M75 200 L 80 198 L 85 200 L 80 202 Z" fill="#D4AF37" />
+    <path d="M315 200 L 320 198 L 325 200 L 320 202 Z" fill="#D4AF37" />
+  </g>
+
+  <!-- Central Crescent Moon and Star -->
+  <g transform="translate(200, 200)" filter="url(#ornamentGlow)">
+    <!-- Gently rotating moon -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="-5" to="5" dur="4s" repeatCount="indefinite" additive="sum" />
+      <animateTransform attributeName="transform" type="rotate" from="5" to="-5" dur="4s" begin="4s" repeatCount="indefinite" additive="sum" />
+      <path d="M -15,-30 A 40,40 0 1,1 -30,40 A 50,50 0 1,0 -15,-30 Z" fill="#D4AF37" />
+    </g>
+    <!-- Pulsating central star -->
+    <path d="M 15,-10 L 18,-3 L 25,0 L 18,3 L 15,10 L 12,3 L 5,0 L 12,-3 Z" fill="#FFFFFF">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="2s" repeatCount="indefinite" />
+    </path>
+  </g>
+</svg>

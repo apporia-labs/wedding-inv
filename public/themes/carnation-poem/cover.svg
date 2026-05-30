@@ -1,0 +1,73 @@
+<svg width="800" height="1120" viewBox="0 0 800 1120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="1120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FBF6EF"/>
+      <stop offset="1" stop-color="#F3EBDD"/>
+    </linearGradient>
+    <filter id="paper">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="matrix" values="1 0 0 0 0.92 0 1 0 0 0.89 0 0 1 0 0.83 0 0 0 0.06 0"/>
+    </filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="20" stdDeviation="22" flood-color="#5D5148" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="1120" fill="url(#bg)"/>
+  <rect width="800" height="1120" filter="url(#paper)" opacity="0.32"/>
+  <path d="M60 78C172 66 298 72 448 84C583 94 686 105 748 112" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.34"/>
+  <path d="M88 980C196 948 344 941 534 958C648 969 726 985 768 998" stroke="#E3D6C6" stroke-width="9" stroke-linecap="round" opacity="0.58"/>
+
+  <g opacity="0.78">
+    <text x="106" y="180" fill="#525A4F" font-family="Georgia, serif" font-size="62" letter-spacing="2">NISAN TORENI</text>
+    <text x="112" y="320" fill="#596256" font-family="Georgia, serif" font-size="70">01|07|28</text>
+    <path d="M114 344H356" stroke="#92978C" stroke-width="2"/>
+    <text x="114" y="415" fill="#596256" font-family="Georgia, serif" font-size="44" letter-spacing="10">CUMARTESI</text>
+    <path d="M231 438H302" stroke="#92978C" stroke-width="2"/>
+  </g>
+
+  <g filter="url(#shadow)" opacity="0.98">
+    <path d="M630 132C642 245 637 364 628 510C620 662 620 812 634 1054" stroke="#6F6F58" stroke-width="5" stroke-linecap="round"/>
+    <path d="M650 245C664 340 665 466 660 612C655 768 658 900 676 1098" stroke="#7D7C61" stroke-width="4" stroke-linecap="round"/>
+    <path d="M622 474C578 460 553 447 530 420" stroke="#727551" stroke-width="4" stroke-linecap="round"/>
+    <path d="M640 600C598 598 564 588 532 560" stroke="#727551" stroke-width="4" stroke-linecap="round"/>
+    <path d="M652 722C703 716 741 723 781 748" stroke="#727551" stroke-width="4" stroke-linecap="round"/>
+
+    <g transform="translate(508 146)">
+      <ellipse cx="92" cy="60" rx="36" ry="22" fill="#7A3C46" transform="rotate(-26 92 60)"/>
+      <ellipse cx="118" cy="54" rx="40" ry="23" fill="#8F4853" transform="rotate(12 118 54)"/>
+      <ellipse cx="138" cy="72" rx="34" ry="22" fill="#A45A66" transform="rotate(38 138 72)"/>
+      <ellipse cx="122" cy="93" rx="39" ry="22" fill="#87424C" transform="rotate(72 122 93)"/>
+      <ellipse cx="91" cy="95" rx="35" ry="21" fill="#B36873" transform="rotate(112 91 95)"/>
+      <ellipse cx="70" cy="80" rx="34" ry="21" fill="#8B434E" transform="rotate(144 70 80)"/>
+      <circle cx="103" cy="77" r="18" fill="#D89995"/>
+      <circle cx="103" cy="77" r="9" fill="#6D5A49"/>
+      <ellipse cx="158" cy="116" rx="24" ry="12" fill="#6C7552" transform="rotate(24 158 116)"/>
+      <ellipse cx="176" cy="96" rx="26" ry="13" fill="#848966" transform="rotate(-22 176 96)"/>
+    </g>
+
+    <g transform="translate(580 340)">
+      <ellipse cx="54" cy="48" rx="30" ry="19" fill="#8A454F" transform="rotate(-18 54 48)"/>
+      <ellipse cx="77" cy="43" rx="30" ry="18" fill="#A55D67" transform="rotate(14 77 43)"/>
+      <ellipse cx="95" cy="56" rx="28" ry="18" fill="#87424C" transform="rotate(42 95 56)"/>
+      <ellipse cx="83" cy="74" rx="30" ry="18" fill="#B56A72" transform="rotate(88 83 74)"/>
+      <ellipse cx="58" cy="77" rx="27" ry="17" fill="#87444E" transform="rotate(128 58 77)"/>
+      <circle cx="73" cy="61" r="14" fill="#DBA09A"/>
+      <circle cx="73" cy="61" r="6" fill="#6D5A49"/>
+      <ellipse cx="24" cy="96" rx="20" ry="10" fill="#6C7552" transform="rotate(-28 24 96)"/>
+      <ellipse cx="40" cy="116" rx="22" ry="11" fill="#91936C" transform="rotate(14 40 116)"/>
+    </g>
+
+    <g transform="translate(495 560)">
+      <ellipse cx="74" cy="90" rx="28" ry="18" fill="#646A4D" transform="rotate(-30 74 90)"/>
+      <ellipse cx="104" cy="118" rx="34" ry="20" fill="#879067" transform="rotate(-10 104 118)"/>
+      <ellipse cx="130" cy="154" rx="36" ry="21" fill="#707553" transform="rotate(34 130 154)"/>
+      <ellipse cx="167" cy="214" rx="42" ry="24" fill="#90946D" transform="rotate(58 167 214)"/>
+    </g>
+  </g>
+
+  <g opacity="0.68">
+    <path d="M124 900C180 902 232 900 290 894" stroke="#B4B0A9" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M177 866C188 853 204 853 215 866C226 879 225 897 212 909L196 925L180 909C167 897 166 879 177 866Z" fill="#B9B4AD"/>
+  </g>
+</svg>
